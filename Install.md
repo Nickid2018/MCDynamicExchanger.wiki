@@ -1,0 +1,2 @@
+First, we need download the JAR file in the releases. (Please choose the lastest version)   
+And then, we should put the file into your **.minecraft/dynamicexchanger** directory. At the same time, you should make a directory named **libs** in the directory, which is important for next operation.
